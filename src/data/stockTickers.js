@@ -167,7 +167,7 @@ export const stockTickersDict = {
     TAQA: "TAQA Arabia",
     ALUM: "Arab Aluminum",
     DGTZ: "DIGITIZE for Investment",
-    EIUD: "EIUD",
+    EIUD: "EIUD", // old ticker
     ADRI: "Arab Develop",
     ARVA: "Arab Valves Co",
     MOSC: "Misr Oils & Soap",
@@ -268,5 +268,7 @@ export const stockTickersDict = {
     GOUR: "Gourmet",
     BONY: "Bonyan for Real Estate Development",
     VALU: "Valu for consumer finance",
-    GPIM: "GPI for urban growth"
+    GPIM: "GPI for urban growth",
+    NARE: "Al Naeem Read Estate holding",
+    "CRST": "Crestmark contracting and real estate"
 };
