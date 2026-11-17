@@ -528,7 +528,8 @@
         "Beltone Real Estate Fund":"BRE",
         "Beltone Silver Fund":"BSF",
         "Beltone Yawmy Fund":"BYF",
-        "C20":"C20HD"
+        "C20":"C20HD",
+        "UBEE": "United Bank",
       },
       EGXStocksList: [],
     }

@@ -345,6 +345,7 @@ import { doc, setDoc } from "firebase/firestore";
         "GPIM": "GPI for urban growth",
         "NARE": "Al Naeem Read Estate holding",
         "CRST": "Crestmark contracting and real estate",
+        "UBEE": "United Bank"
       },
         EGXTickerList:["AALR","ABUK","ACAMD","ACAP","ACGC","ACRO","ADCI","ADIB","ADPC","ADRI","AFDI","AFMC","AIFI","AIH","AJWA","ALCN",
       "ALUM","AMER","AMES","AMIA","AMOC","AMPI","ANFI","APSW","ARAB","ARCC","AREH","ARPI","ARVA","ASCM","ASPI","ATLC","ATQA","AXPH",

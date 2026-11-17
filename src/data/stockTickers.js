@@ -270,5 +270,6 @@ export const stockTickersDict = {
     VALU: "Valu for consumer finance",
     GPIM: "GPI for urban growth",
     NARE: "Al Naeem Read Estate holding",
-    "CRST": "Crestmark contracting and real estate"
+    CRST: "Crestmark contracting and real estate",
+    UBEE: "United Bank"
 };
